@@ -1,0 +1,6 @@
+{
+  "name": "NoteShare",
+  "description": "O‘quvchilar uchun konspektlar, amaliy testlar va savol-javob hamjamiyati platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
